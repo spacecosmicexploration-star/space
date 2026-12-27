@@ -1,0 +1,1151 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050711">
+
+    <meta name="description" content="SPACE — Uma central de exploração espacial. Descubra planetas, galáxias, missões e fenômenos astronômicos.">
+
+    <title>SPACE — Além do Conhecido</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- FUNDO ESPACIAL -->
+
+    <div class="space-background">
+        <div class="background-glow glow-one"></div>
+        <div class="background-glow glow-two"></div>
+        <div class="background-stars"></div>
+    </div>
+
+
+    <!-- CABEÇALHO -->
+
+    <header class="header" id="header">
+
+        <div class="container header-content">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">✦</span>
+                SPACE<span class="logo-dot">.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <nav class="navbar" id="navbar">
+
+                <a href="#inicio">INÍCIO</a>
+                <a href="#relogio-mundial">RELÓGIO MUNDIAL</a>
+                <a href="#eventos">EVENTOS</a>
+                <a href="#sistema-solar">SISTEMA SOLAR</a>
+                <a href="#universo">UNIVERSO</a>
+                <a href="#exploracao">EXPLORAÇÃO</a>
+
+            </nav>
+
+            <a href="#imagem-do-dia" class="header-button">
+                EXPLORAR <span>↗</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-tag">
+                    <span class="status-dot"></span>
+                    CENTRAL DE EXPLORAÇÃO ESPACIAL
+                </div>
+
+                <span class="hero-pretitle">
+                    ALÉM DO CONHECIDO
+                </span>
+
+                <h1>
+                    O UNIVERSO<br>
+                    <span>É INFINITO.</span>
+                </h1>
+
+                <p>
+                    Explore mundos desconhecidos, descubra os
+                    mistérios do cosmos e acompanhe as maiores
+                    descobertas da humanidade.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#sistema-solar" class="primary-button">
+                        INICIAR EXPLORAÇÃO →
+                    </a>
+
+                    <a href="#eventos" class="secondary-button">
+                        ACONTECIMENTOS ESPACIAIS
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAINEL DE INFORMAÇÕES -->
+
+        <section class="quick-info">
+
+            <div class="container quick-info-grid">
+
+                <div class="quick-info-item">
+                    <span class="info-label">DATA ATUAL</span>
+                    <strong id="spaceDate">CARREGANDO...</strong>
+                    <small>Calendário terrestre</small>
+                </div>
+
+                <div class="quick-info-item">
+                    <span class="info-label">HORÁRIO DE BRASÍLIA</span>
+                    <strong id="spaceClock">--:--:--</strong>
+                    <small>Horário oficial de Brasília · UTC−3</small>
+                </div>
+
+                <div class="quick-info-item">
+                    <span class="info-label">NOSSA GALÁXIA</span>
+                    <strong>VIA LÁCTEA</strong>
+                    <small>Grupo Local</small>
+                </div>
+
+                <div class="quick-info-item">
+                    <span class="info-label">SISTEMA SOLAR</span>
+                    <strong>08 PLANETAS</strong>
+                    <small>Uma estrela central</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RELÓGIO MUNDIAL -->
+
+        <section class="section world-clock-section" id="relogio-mundial">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">HORÁRIOS AO REDOR DO PLANETA</span>
+
+                        <h2>
+                            RELÓGIO <span>MUNDIAL.</span>
+                        </h2>
+
+                        <p>
+                            Descubra o horário atual em diferentes partes
+                            do mundo. Pesquise cidades, estados ou países
+                            e acompanhe vários fusos horários simultaneamente.
+                        </p>
+                    </div>
+
+                    <span class="section-number">01 / WORLD CLOCK</span>
+
+                </div>
+
+
+                <!-- PESQUISA DE LOCAL -->
+
+                <div class="world-clock-search">
+
+                    <div class="world-clock-search-info">
+
+                        <span class="world-clock-search-icon">⌖</span>
+
+                        <div>
+                            <strong>ENCONTRE UM LUGAR</strong>
+                            <small>Digite uma cidade, estado ou país.</small>
+                        </div>
+
+                    </div>
+
+                    <div class="world-clock-input-area">
+
+                        <input
+                            type="text"
+                            id="worldClockSearch"
+                            placeholder="Ex.: Tóquio, Nova York, Londres..."
+                            autocomplete="off"
+                            aria-label="Pesquisar cidade, estado ou país"
+                        >
+
+                        <button id="worldClockAdd" type="button">
+                            ADICIONAR <span>+</span>
+                        </button>
+
+                    </div>
+
+                    <div
+                        class="world-clock-feedback"
+                        id="worldClockFeedback"
+                        aria-live="polite"
+                    >
+                        PESQUISE UM LOCAL PARA ADICIONÁ-LO AO SEU PAINEL.
+                    </div>
+
+                </div>
+
+
+                <!-- RELÓGIOS -->
+
+                <div class="world-clock-grid" id="worldClockGrid">
+
+                    <article
+                        class="world-clock-card"
+                        data-timezone="America/Sao_Paulo"
+                    >
+
+                        <div class="world-clock-card-top">
+
+                            <div>
+
+                                <span class="world-clock-live">
+                                    <span class="status-dot"></span>
+                                    HORÁRIO EM TEMPO REAL
+                                </span>
+
+                                <h3>São Paulo</h3>
+
+                                <p class="world-clock-country">
+                                    Brasil
+                                </p>
+
+                            </div>
+
+                            <span class="world-clock-globe">◉</span>
+
+                        </div>
+
+
+                        <div class="world-clock-time">
+                            <span class="world-clock-hours">--:--:--</span>
+                        </div>
+
+
+                        <div class="world-clock-card-bottom">
+
+                            <span class="world-clock-date">
+                                CARREGANDO DATA...
+                            </span>
+
+                            <span class="world-clock-zone">
+                                America/Sao_Paulo
+                            </span>
+
+                        </div>
+
+
+                        <button
+                            class="world-clock-remove"
+                            type="button"
+                            aria-label="Remover São Paulo"
+                            disabled
+                        >
+                            LOCAL PRINCIPAL
+                        </button>
+
+                    </article>
+
+                </div>
+
+
+                <div class="world-clock-footer">
+                    <span>✦</span>
+                    OS HORÁRIOS SÃO ATUALIZADOS AUTOMATICAMENTE.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VISÃO GERAL -->
+
+        <section class="section overview-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">CENTRAL DE CONTROLE</span>
+
+                        <h2>
+                            O ESPAÇO <span>AGORA.</span>
+                        </h2>
+
+                        <p>
+                            Informações e acontecimentos para acompanhar
+                            o universo em constante transformação.
+                        </p>
+                    </div>
+
+                    <span class="section-number">01 / DASHBOARD</span>
+
+                </div>
+
+                <div class="overview-grid">
+
+                    <article class="overview-card overview-large">
+
+                        <div class="overview-card-top">
+                            <span class="overview-icon">☀</span>
+                            <span class="overview-label">ATIVIDADE SOLAR</span>
+                        </div>
+
+                        <h3>O SOL</h3>
+
+                        <p>
+                            Acompanhe erupções solares, ejeções de massa
+                            coronal e fenômenos que influenciam o ambiente
+                            espacial próximo à Terra.
+                        </p>
+
+                        <a href="#eventos">
+                            ACOMPANHAR ATIVIDADE →
+                        </a>
+
+                    </article>
+
+                    <article class="overview-card">
+
+                        <div class="overview-card-top">
+                            <span class="overview-icon">☄</span>
+                            <span class="overview-label">FENÔMENOS</span>
+                        </div>
+
+                        <h3>EVENTOS CELESTES</h3>
+
+                        <p>
+                            Eclipses, chuvas de meteoros e outros
+                            acontecimentos astronômicos.
+                        </p>
+
+                        <a href="#eventos">
+                            VER EVENTOS →
+                        </a>
+
+                    </article>
+
+                    <article class="overview-card">
+
+                        <div class="overview-card-top">
+                            <span class="overview-icon">✧</span>
+                            <span class="overview-label">DESCOBERTAS</span>
+                        </div>
+
+                        <h3>NOVAS FRONTEIRAS</h3>
+
+                        <p>
+                            Descobertas científicas e novidades
+                            sobre a exploração do universo.
+                        </p>
+
+                        <a href="#exploracao">
+                            EXPLORAR DESCOBERTAS →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EVENTOS -->
+
+        <section class="section events-section" id="eventos">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">ACONTECIMENTOS CELESTES</span>
+
+                        <h2>
+                            O QUE ACONTECE <span>NO ESPAÇO?</span>
+                        </h2>
+
+                        <p>
+                            Acompanhe registros de atividade espacial
+                            e fenômenos astronômicos.
+                        </p>
+                    </div>
+
+                    <span class="section-number">02 / EVENTOS</span>
+
+                </div>
+
+                <div class="events-status">
+
+                    <span class="status-dot"></span>
+
+                    <span id="eventsStatus">
+                        PREPARANDO INFORMAÇÕES...
+                    </span>
+
+                </div>
+
+                <div class="events-grid" id="eventsGrid">
+
+                    <article class="event-card">
+                        <div class="event-card-icon">☄</div>
+
+                        <span class="event-category">
+                            ASTRONOMIA
+                        </span>
+
+                        <h3>Fenômenos celestes</h3>
+
+                        <p>
+                            Informações sobre acontecimentos
+                            astronômicos.
+                        </p>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-card-icon">☀</div>
+
+                        <span class="event-category">
+                            SOL
+                        </span>
+
+                        <h3>Atividade solar</h3>
+
+                        <p>
+                            Acompanhe os registros de atividade
+                            da nossa estrela.
+                        </p>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-card-icon">🌍</div>
+
+                        <span class="event-category">
+                            TERRA
+                        </span>
+
+                        <h3>Clima espacial</h3>
+
+                        <p>
+                            Descubra como o ambiente espacial
+                            pode influenciar nosso planeta.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="section-note">
+                    Os registros de atividade solar e os eventos
+                    visíveis no céu são categorias diferentes.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMAGEM DO DIA -->
+
+        <section class="section daily-section" id="imagem-do-dia">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">UMA JANELA PARA O COSMOS</span>
+
+                        <h2>
+                            IMAGEM <span>DO DIA.</span>
+                        </h2>
+
+                        <p>
+                            Fotografias e registros astronômicos
+                            selecionados pela NASA.
+                        </p>
+                    </div>
+
+                    <span class="section-number">03 / DESTAQUE</span>
+
+                </div>
+
+                <div class="daily-card" id="dailyCard">
+
+                    <div class="daily-image" id="dailyImage">
+
+                        <div class="daily-loading">
+                            <span>✦</span>
+                            <p>AGUARDANDO CONEXÃO...</p>
+                        </div>
+
+                    </div>
+
+                    <div class="daily-content">
+
+                        <span class="eyebrow">
+                            IMAGEM ASTRONÔMICA DO DIA
+                        </span>
+
+                        <h3 id="dailyTitle">
+                            O universo em destaque
+                        </h3>
+
+                        <p id="dailyDescription">
+                            Uma janela para observar as maravilhas
+                            do universo.
+                        </p>
+
+                        <div class="daily-footer">
+
+                            <span id="dailyDate">
+                                DATA: AGUARDANDO
+                            </span>
+
+                            <a
+                                id="dailySource"
+                                href="https://science.nasa.gov/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                FONTE: NASA ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SISTEMA SOLAR -->
+
+        <section class="section solar-section" id="sistema-solar">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">NOSSA VIZINHANÇA CÓSMICA</span>
+
+                        <h2>
+                            SISTEMA <span>SOLAR.</span>
+                        </h2>
+
+                        <p>
+                            Oito planetas, uma estrela e incontáveis
+                            descobertas esperando para serem exploradas.
+                        </p>
+                    </div>
+
+                    <span class="section-number">04 / SISTEMA SOLAR</span>
+
+                </div>
+
+
+                <!-- VISUALIZAÇÃO ORBITAL -->
+
+                <div class="solar-intro">
+
+                    <div>
+                        <span class="solar-intro-label">
+                            UMA ESTRELA. OITO PLANETAS.
+                        </span>
+
+                        <h3>
+                            UM SISTEMA<br>
+                            EXTRAORDINÁRIO.
+                        </h3>
+                    </div>
+
+                    <p>
+                        Do pequeno Mercúrio ao distante Netuno,
+                        explore os mundos que orbitam nossa estrela
+                        e descubra suas características.
+                    </p>
+
+                </div>
+
+
+                <div class="solar-system-visual" id="solarSystemVisual">
+
+                    <div class="solar-system-center">
+                        <div class="sun-visual"></div>
+                    </div>
+
+                    <div class="orbit orbit-one">
+                        <div class="orbit-planet orbit-mercury"></div>
+                    </div>
+
+                    <div class="orbit orbit-two">
+                        <div class="orbit-planet orbit-venus"></div>
+                    </div>
+
+                    <div class="orbit orbit-three">
+                        <div class="orbit-planet orbit-earth"></div>
+                    </div>
+
+                    <div class="orbit orbit-four">
+                        <div class="orbit-planet orbit-mars"></div>
+                    </div>
+
+                    <div class="orbit orbit-five">
+                        <div class="orbit-planet orbit-jupiter"></div>
+                    </div>
+
+                    <div class="orbit orbit-six">
+                        <div class="orbit-planet orbit-saturn"></div>
+                    </div>
+
+                    <div class="orbit orbit-seven">
+                        <div class="orbit-planet orbit-uranus"></div>
+                    </div>
+
+                    <div class="orbit orbit-eight">
+                        <div class="orbit-planet orbit-neptune"></div>
+                    </div>
+
+                </div>
+
+                <p class="solar-system-caption">
+                    REPRESENTAÇÃO ILUSTRATIVA · DISTÂNCIAS E TAMANHOS NÃO ESTÃO EM ESCALA
+                </p>
+
+
+                <!-- PLANETAS -->
+
+                <div class="planets-grid" id="planetsGrid">
+
+                    <article class="planet-card">
+                        <div class="planet-visual mercury"></div>
+                        <span class="planet-order">01 / PLANETA</span>
+                        <h3>Mercúrio</h3>
+                        <p>O menor planeta do Sistema Solar.</p>
+                        <button data-planet="mercurio" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual venus"></div>
+                        <span class="planet-order">02 / PLANETA</span>
+                        <h3>Vênus</h3>
+                        <p>Um mundo de temperaturas extremas.</p>
+                        <button data-planet="venus" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual earth"></div>
+                        <span class="planet-order">03 / PLANETA</span>
+                        <h3>Terra</h3>
+                        <p>Nosso lar no universo.</p>
+                        <button data-planet="terra" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual mars"></div>
+                        <span class="planet-order">04 / PLANETA</span>
+                        <h3>Marte</h3>
+                        <p>O conhecido planeta vermelho.</p>
+                        <button data-planet="marte" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual jupiter"></div>
+                        <span class="planet-order">05 / PLANETA</span>
+                        <h3>Júpiter</h3>
+                        <p>O gigante gasoso do nosso sistema.</p>
+                        <button data-planet="jupiter" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual saturn"></div>
+                        <span class="planet-order">06 / PLANETA</span>
+                        <h3>Saturno</h3>
+                        <p>Famoso por seu impressionante sistema de anéis.</p>
+                        <button data-planet="saturno" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual uranus"></div>
+                        <span class="planet-order">07 / PLANETA</span>
+                        <h3>Urano</h3>
+                        <p>Um gigante de coloração azul-esverdeada.</p>
+                        <button data-planet="urano" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                    <article class="planet-card">
+                        <div class="planet-visual neptune"></div>
+                        <span class="planet-order">08 / PLANETA</span>
+                        <h3>Netuno</h3>
+                        <p>Um mundo distante e extremamente frio.</p>
+                        <button data-planet="netuno" class="planet-button">
+                            EXPLORAR PLANETA →
+                        </button>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MOVIMENTOS PLANETÁRIOS -->
+
+        <section class="section rotation-section" id="rotacao">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">MOVIMENTOS PLANETÁRIOS</span>
+
+                        <h2>
+                            O TEMPO <span>EM OUTROS MUNDOS.</span>
+                        </h2>
+
+                        <p>
+                            Compare a rotação e a translação
+                            dos planetas do Sistema Solar.
+                        </p>
+                    </div>
+
+                    <span class="section-number">05 / MOVIMENTOS</span>
+
+                </div>
+
+                <div class="rotation-table-wrap">
+
+                    <table class="rotation-table">
+
+                        <thead>
+                            <tr>
+                                <th>PLANETA</th>
+                                <th>ROTAÇÃO</th>
+                                <th>TRANSLAÇÃO</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="rotationTableBody">
+
+                            <tr>
+                                <td>Mercúrio</td>
+                                <td>58,6 dias terrestres</td>
+                                <td>88 dias terrestres</td>
+                            </tr>
+
+                            <tr>
+                                <td>Vênus</td>
+                                <td>243 dias terrestres</td>
+                                <td>225 dias terrestres</td>
+                            </tr>
+
+                            <tr>
+                                <td>Terra</td>
+                                <td>23 h 56 min</td>
+                                <td>365,25 dias</td>
+                            </tr>
+
+                            <tr>
+                                <td>Marte</td>
+                                <td>24 h 37 min</td>
+                                <td>687 dias terrestres</td>
+                            </tr>
+
+                            <tr>
+                                <td>Júpiter</td>
+                                <td>9 h 56 min</td>
+                                <td>11,86 anos terrestres</td>
+                            </tr>
+
+                            <tr>
+                                <td>Saturno</td>
+                                <td>10 h 33 min</td>
+                                <td>29,4 anos terrestres</td>
+                            </tr>
+
+                            <tr>
+                                <td>Urano</td>
+                                <td>17 h 14 min</td>
+                                <td>84 anos terrestres</td>
+                            </tr>
+
+                            <tr>
+                                <td>Netuno</td>
+                                <td>16 h 6 min</td>
+                                <td>164,8 anos terrestres</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="rotation-explanation">
+
+                    <div>
+                        <span class="eyebrow">ROTAÇÃO</span>
+                        <h3>UM PLANETA GIRANDO.</h3>
+                        <p>
+                            Movimento realizado pelo planeta
+                            ao girar em torno do próprio eixo.
+                        </p>
+                    </div>
+
+                    <div>
+                        <span class="eyebrow">TRANSLAÇÃO</span>
+                        <h3>UMA VIAGEM AO REDOR DO SOL.</h3>
+                        <p>
+                            Movimento orbital realizado pelo planeta
+                            ao redor de sua estrela.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UNIVERSO PROFUNDO -->
+
+        <section class="section universe-section" id="universo">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">ALÉM DO SISTEMA SOLAR</span>
+
+                        <h2>
+                            UNIVERSO <span>PROFUNDO.</span>
+                        </h2>
+
+                        <p>
+                            Existem estruturas e fenômenos muito
+                            maiores e mais misteriosos do que
+                            nossa vizinhança cósmica.
+                        </p>
+                    </div>
+
+                    <span class="section-number">06 / UNIVERSO</span>
+
+                </div>
+
+                <div class="universe-grid">
+
+                    <article class="universe-card universe-galaxy">
+
+                        <div class="universe-card-overlay"></div>
+
+                        <div class="universe-card-content">
+                            <span>01 / ESTRUTURAS CÓSMICAS</span>
+                            <h3>GALÁXIAS</h3>
+                            <p>
+                                Enormes sistemas de estrelas,
+                                gás, poeira e matéria escura.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="universe-card universe-nebula">
+
+                        <div class="universe-card-overlay"></div>
+
+                        <div class="universe-card-content">
+                            <span>02 / BERÇOS ESTELARES</span>
+                            <h3>NEBULOSAS</h3>
+                            <p>
+                                Nuvens de gás e poeira onde
+                                estrelas podem nascer.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="universe-card universe-blackhole">
+
+                        <div class="universe-card-overlay"></div>
+
+                        <div class="universe-card-content">
+                            <span>03 / GRAVIDADE EXTREMA</span>
+                            <h3>BURACOS NEGROS</h3>
+                            <p>
+                                Regiões do espaço-tempo com
+                                gravidade extremamente intensa.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="universe-card universe-stars">
+
+                        <div class="universe-card-overlay"></div>
+
+                        <div class="universe-card-content">
+                            <span>04 / OBJETOS CELESTES</span>
+                            <h3>ESTRELAS</h3>
+                            <p>
+                                Esferas de plasma que produzem
+                                energia por fusão nuclear.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPLORAÇÃO ESPACIAL -->
+
+        <section class="section exploration-section" id="exploracao">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">A HUMANIDADE ALÉM DA TERRA</span>
+
+                        <h2>
+                            EXPLORAÇÃO <span>ESPACIAL.</span>
+                        </h2>
+
+                        <p>
+                            Conheça as tecnologias e missões
+                            que ampliam nossas fronteiras.
+                        </p>
+                    </div>
+
+                    <span class="section-number">07 / EXPLORAÇÃO</span>
+
+                </div>
+
+                <div class="exploration-grid" id="explorationGrid">
+
+                    <article class="exploration-card">
+
+                        <span class="exploration-number">01</span>
+
+                        <span class="eyebrow">AGÊNCIAS ESPACIAIS</span>
+
+                        <h3>NASA</h3>
+
+                        <p>
+                            Pesquisas científicas, observação da Terra,
+                            exploração planetária e missões espaciais.
+                        </p>
+
+                        <a href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer">
+                            CONHECER A NASA ↗
+                        </a>
+
+                    </article>
+
+                    <article class="exploration-card">
+
+                        <span class="exploration-number">02</span>
+
+                        <span class="eyebrow">OBSERVATÓRIO ESPACIAL</span>
+
+                        <h3>JAMES WEBB</h3>
+
+                        <p>
+                            Um telescópio espacial que investiga
+                            galáxias, estrelas e atmosferas planetárias.
+                        </p>
+
+                        <a href="https://science.nasa.gov/mission/webb/" target="_blank" rel="noopener noreferrer">
+                            EXPLORAR O WEBB ↗
+                        </a>
+
+                    </article>
+
+                    <article class="exploration-card">
+
+                        <span class="exploration-number">03</span>
+
+                        <span class="eyebrow">PLANETA VERMELHO</span>
+
+                        <h3>MARTE</h3>
+
+                        <p>
+                            Sondas e robôs investigam a superfície
+                            e a história do planeta vermelho.
+                        </p>
+
+                        <a href="https://science.nasa.gov/mars/" target="_blank" rel="noopener noreferrer">
+                            EXPLORAR MARTE ↗
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHAMADA FINAL -->
+
+        <section class="universe-banner">
+
+            <div class="container universe-banner-content">
+
+                <span class="eyebrow">
+                    O DESCONHECIDO NOS AGUARDA
+                </span>
+
+                <h2>
+                    O UNIVERSO NÃO<br>
+                    TEM <span>FRONTEIRAS.</span>
+                </h2>
+
+                <p>
+                    Cada descoberta é o começo de uma nova pergunta.
+                    Continue explorando.
+                </p>
+
+                <a
+                    href="https://science.nasa.gov/universe/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="primary-button"
+                >
+                    EXPLORAR O UNIVERSO ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#inicio" class="logo">
+                    <span class="logo-icon">✦</span>
+                    SPACE<span class="logo-dot">.</span>
+                </a>
+
+                <p>
+                    Uma jornada pelo universo.
+                    Ciência, conhecimento e exploração espacial.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <span>EXPLORAR</span>
+
+                <a href="#eventos">Eventos</a>
+                <a href="#imagem-do-dia">Imagem do dia</a>
+                <a href="#relogio-mundial">Relógio mundial</a>
+                <a href="#sistema-solar">Sistema Solar</a>
+                <a href="#universo">Universo profundo</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <span>FONTES CIENTÍFICAS</span>
+
+                <a href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA</a>
+
+                <a href="https://science.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Science</a>
+
+                <a href="https://www.esa.int/" target="_blank" rel="noopener noreferrer">ESA</a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <span>© 2026 SPACE. TODOS OS DIREITOS RESERVADOS.</span>
+
+            <span>ALÉM DO CONHECIDO. ✦</span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
